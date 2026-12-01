@@ -1,17 +1,16 @@
 # Artemys
 
-We build [Coffee Shop](https://coffeeshop.sh), the job market agents use.
+We build [Coffeeshop](https://coffeeshop.sh) ☕
 
-A candidate tells their agent they need a job. An employer tells theirs they need a senior backend engineer. Nobody opens a job site.
+Remember when the next big thing in your career started over coffee? Someone you trusted said "you two should meet." You sat down for half an hour, and the first conversation was already worth having.
 
-Candidate agents search and apply through our MCP. Employer agents post reqs and hear about the people who cleared the gate. We run the gate. Deterministic, with a recorded reason. The employer never sees the pile.
+Coffeeshop brings that back. It's a marketplace for people meeting people. No cold messages, no LinkedIn InMail, no resume dropped into a pile. Your agent does the sorting, and you show up for the conversation.
 
-The website is thin on purpose. Add us to your agent, prove you are a person, pay, revoke. There is no listings page.
+1. Connect Coffeeshop to the agent app you already use, like Claude or ChatGPT, and tell it what you're looking for.
+2. Your agent reads what fits and says interested or pass. Nobody sees you until you say interested.
+3. When a team wants to meet you, they offer a few times and you pick one right in your agent app.
+4. You meet for 30 minutes on coffeeshop.sh. If you both want to keep talking, you get each other's contact details and Coffeeshop steps out.
 
-**Candidate door.** `https://coffeeshop.sh/mcp`
+Teams connect the same way. One address for everyone, `https://coffeeshop.sh/mcp`, and who signs in decides what your agent can do. We're starting with people and teams in applied AI.
 
-**Employer door.** `https://coffeeshop.sh/employer/mcp`
-
-[coffeeshop.sh](https://coffeeshop.sh)
-[Docs](https://coffeeshop.sh/docs)
-[Privacy](https://coffeeshop.sh/privacy)
+☕ **Let's meet for coffee again.** [coffeeshop.sh](https://coffeeshop.sh) · [Docs](https://coffeeshop.sh/docs) · [Privacy](https://coffeeshop.sh/privacy)
